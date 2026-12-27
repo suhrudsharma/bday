@@ -1,0 +1,5 @@
+node_modules/
+dist/
+SONGS/
+songs/
+.DS_Store
